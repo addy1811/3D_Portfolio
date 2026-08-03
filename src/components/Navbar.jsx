@@ -32,7 +32,7 @@ const Navbar = () => {
               onClick={() => { setActive(""); window.scrollTo(0, 0); }}>
           <img src={logo} alt="logo" className="w-9 h-9 object-contain" />
           <p className="text-white text-[18px] font-bold">
-            Aditya <span className="sm:block hidden">| Web&nbsp;Developer</span>
+            Aditya <span className="sm:block hidden">| Software&nbsp;Developer</span>
           </p>
         </Link>
 
