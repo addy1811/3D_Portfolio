@@ -67,7 +67,7 @@ describe("App", () => {
 
   it("closes the preview on a click", () => {
     open("/degree");
-    fireEvent.click(screen.getByRole("button", { name: /degree 2/i }));
+    fireEvent.click(screen.getByRole("button", { name: /higher secondary/i }));
     // Outside the page wrapper, so it can cover the navbar.
     expect(screen.getByRole("dialog").parentElement).toBe(document.body);
     fireEvent.click(screen.getByRole("dialog"));

@@ -54,9 +54,8 @@ export const projects: Project[] = [
 
 export const roles: string[] = [
   "Web Developer",
-  "React Native Developer",
-  "Backend Developer",
-  "Digital Marketer",
+  "Software Engineer",
+  "Backend Engineer",
 ];
 
 export const navLinks: {

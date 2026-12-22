@@ -23,8 +23,12 @@ describe("content", () => {
     ]);
   });
 
-  it("has the four roles and nav links, and no email yet", () => {
-    expect(roles).toHaveLength(4);
+  it("has the roles, nav links and contact email", () => {
+    expect(roles).toEqual([
+      "Web Developer",
+      "Software Engineer",
+      "Backend Engineer",
+    ]);
     expect(navLinks.map((l) => l.id)).toEqual([
       "home",
       "work",

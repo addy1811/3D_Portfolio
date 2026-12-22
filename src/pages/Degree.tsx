@@ -5,8 +5,8 @@ import Gallery from "../components/Gallery";
 
 const degrees = [
   { title: "B.Tech, Computer Science & Engineering", image: btech },
-  { title: "Degree 1", image: degree1 },
-  { title: "Degree 2", image: degree2 },
+  { title: "Secondary School Certificate", image: degree1 },
+  { title: "Higher Secondary School Certificate", image: degree2 },
 ];
 
 export default function Degree() {
