@@ -1,8 +1,10 @@
+import btech from "../assets/degree/btech.jpg";
 import degree1 from "../assets/degree/degree1.jpg";
 import degree2 from "../assets/degree/degree2.jpg";
 import Gallery from "../components/Gallery";
 
 const degrees = [
+  { title: "B.Tech, Computer Science & Engineering", image: btech },
   { title: "Degree 1", image: degree1 },
   { title: "Degree 2", image: degree2 },
 ];

@@ -6,9 +6,9 @@ const ALL_WORK = "https://github.com/addy1811?tab=repositories";
 
 /* Column span and screenshot framing, in the order of `projects`. The
    screenshots are about 2:1. The narrow card keeps the left edge, where its
-   headline is; the full-width card shows the whole frame. */
+   headline is; the other two show the whole frame. */
 const layouts = [
-  { span: "md:col-span-7", frame: "aspect-[2/1] md:aspect-auto md:h-60 lg:h-80", position: "object-center" },
+  { span: "md:col-span-7", frame: "aspect-[2/1] md:aspect-auto md:h-60 lg:h-80", position: "!object-contain bg-[#090c1a]" },
   { span: "md:col-span-5", frame: "aspect-[2/1] md:aspect-auto md:h-60 lg:h-80", position: "object-left" },
   { span: "md:col-span-12", frame: "aspect-[1893/854]", position: "object-left" },
 ];

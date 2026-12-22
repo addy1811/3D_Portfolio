@@ -1,5 +1,5 @@
 import encoredrop from "./assets/encoredrop.png";
-import momento from "./assets/momento.png";
+import momento from "./assets/momento.webp";
 import reckoning from "./assets/reckoning.webp";
 import html from "./assets/tech/html.png";
 import css from "./assets/tech/css.png";

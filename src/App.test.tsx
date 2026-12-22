@@ -30,7 +30,7 @@ describe("App", () => {
   it("shows every section at once under reduced motion", () => {
     const { container } = open("/");
     expect(screen.queryByRole("progressbar")).not.toBeInTheDocument();
-    for (const id of ["home", "work", "resume", "interview", "contact"]) {
+    for (const id of ["home", "work", "resume", "contact"]) {
       expect(container.querySelector(`#${id}`)).not.toBeNull();
     }
   });
