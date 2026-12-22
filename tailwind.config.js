@@ -1,3 +1,4 @@
+import plugin from "tailwindcss/plugin";
 import animate from "tailwindcss-animate";
 
 /** @type {import('tailwindcss').Config} */
@@ -52,5 +53,15 @@ export default {
       },
     },
   },
-  plugins: [animate],
+  plugins: [
+    animate,
+    // Laptop windows and landscape phones. A variant rather than a screen,
+    // because non-pixel screens disable Tailwind's max-* variants.
+    plugin(({ addVariant }) =>
+      addVariant(
+        "short",
+        "@media (max-height: 740px) and (min-aspect-ratio: 1/1)",
+      ),
+    ),
+  ],
 };
