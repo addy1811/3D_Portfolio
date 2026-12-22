@@ -1,5 +1,4 @@
 import plugin from "tailwindcss/plugin";
-import animate from "tailwindcss-animate";
 
 /** @type {import('tailwindcss').Config} */
 export default {
@@ -7,12 +6,6 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: "#050816",
-        secondary: "#aaa6c3",
-        tertiary: "#151030",
-        "black-100": "#100d25",
-        "black-200": "#090325",
-        "white-100": "#f3f3f3",
         bg: "hsl(var(--bg) / <alpha-value>)",
         surface: "hsl(var(--surface) / <alpha-value>)",
         "text-primary": "hsl(var(--text) / <alpha-value>)",
@@ -42,19 +35,9 @@ export default {
         "role-fade-in": "role-fade-in 0.4s ease-out",
         "gradient-shift": "gradient-shift 6s ease infinite",
       },
-      boxShadow: {
-        card: "0px 35px 120px -15px #211e35",
-      },
-      screens: {
-        xs: "450px",
-      },
-      backgroundImage: {
-        "hero-pattern": "url('/src/assets/herobg.png')",
-      },
     },
   },
   plugins: [
-    animate,
     // Laptop windows and landscape phones. A variant rather than a screen,
     // because non-pixel screens disable Tailwind's max-* variants.
     plugin(({ addVariant }) =>
