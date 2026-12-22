@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import Reveal from "../components/Reveal";
 import { projects, type Project } from "../content";
 import { useReducedMotion } from "../hooks/useReducedMotion";
 
@@ -12,30 +12,6 @@ const layouts = [
   { span: "md:col-span-5", frame: "aspect-[2/1] md:aspect-auto md:h-60 lg:h-80", position: "object-left" },
   { span: "md:col-span-12", frame: "aspect-[1893/854]", position: "object-left" },
 ];
-
-function Reveal({
-  reduced,
-  className,
-  children,
-}: {
-  reduced: boolean;
-  className?: string;
-  children: React.ReactNode;
-}) {
-  // A plain element, so no hidden starting style can be left behind.
-  if (reduced) return <div className={className}>{children}</div>;
-  return (
-    <motion.div
-      className={className}
-      initial={{ opacity: 0, y: 30 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "-100px" }}
-      transition={{ duration: 1, ease: [0.25, 0.1, 0.25, 1] }}
-    >
-      {children}
-    </motion.div>
-  );
-}
 
 const textLink =
   "rounded-full border border-stroke px-4 py-2 text-xs text-text-primary transition-colors hover:border-white/40";

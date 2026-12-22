@@ -1,6 +1,19 @@
 import encoredrop from "./assets/encoredrop.png";
 import momento from "./assets/momento.png";
 import reckoning from "./assets/reckoning.webp";
+import html from "./assets/tech/html.png";
+import css from "./assets/tech/css.png";
+import javascript from "./assets/tech/javascript.png";
+import typescript from "./assets/tech/typescript.png";
+import reactjs from "./assets/tech/reactjs.png";
+import redux from "./assets/tech/redux.png";
+import tailwind from "./assets/tech/tailwind.png";
+import nodejs from "./assets/tech/nodejs.png";
+import mongodb from "./assets/tech/mongodb.png";
+import threejs from "./assets/tech/threejs.svg";
+import git from "./assets/tech/git.png";
+import figma from "./assets/tech/figma.png";
+import docker from "./assets/tech/docker.png";
 
 export interface Project {
   name: string;
@@ -61,4 +74,24 @@ export const contactEmail: string = "";
 
 export const socials: { label: string; href: string }[] = [
   { label: "GitHub", href: "https://github.com/addy1811" },
+];
+
+export const about: string =
+  "I'm a skilled software developer with experience in JavaScript, and expertise in frameworks like React, Node.js, and Three.js. I'm a quick learner and collaborate closely with clients to create efficient, scalable, and user-friendly solutions that solve real-world problems. Let's work together to bring your ideas to life!";
+
+// `invert` is for black artwork, which would vanish on the dark background.
+export const skills: { name: string; icon: string; invert?: boolean }[] = [
+  { name: "HTML 5", icon: html },
+  { name: "CSS 3", icon: css },
+  { name: "JavaScript", icon: javascript },
+  { name: "TypeScript", icon: typescript },
+  { name: "React JS", icon: reactjs },
+  { name: "Redux Toolkit", icon: redux },
+  { name: "Tailwind CSS", icon: tailwind },
+  { name: "Node JS", icon: nodejs },
+  { name: "MongoDB", icon: mongodb },
+  { name: "Three JS", icon: threejs, invert: true },
+  { name: "Git", icon: git },
+  { name: "Figma", icon: figma },
+  { name: "Docker", icon: docker },
 ];
