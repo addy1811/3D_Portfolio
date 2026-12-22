@@ -31,6 +31,6 @@ describe("content", () => {
       "resume",
       "contact",
     ]);
-    expect(contactEmail).toBe("");
+    expect(contactEmail).toBe("adityamewar061@gmail.com");
   });
 });

@@ -70,7 +70,7 @@ export const navLinks: {
 ];
 
 // Empty until an address is supplied.
-export const contactEmail: string = "";
+export const contactEmail: string = "adityamewar061@gmail.com";
 
 export const socials: { label: string; href: string }[] = [
   { label: "GitHub", href: "https://github.com/addy1811" },
